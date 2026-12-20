@@ -1,0 +1,64 @@
+{
+  "item": {
+    "id": "979898020220",
+    "restype": "watchface",
+    "name": "今日当值",
+    "description": "## 今日当值\n\n「今日当值」是一款《明日方舟：终末地》主题同人表盘，提供管理员、洛茜两款角色样式，支持自由切换。\n\n### 表盘功能\n\n- 时间、日期及星期显示\n- 双角色样式切换\n- AOD 息屏显示\n\n### 适配机型\n\n- 小米手环 10、11\n- 小米手环 9 Pro、10 Pro\n\n### 搭配推荐\n\n可搭配「帝江号终端」图标包使用。\n\n---\n\n本表盘为非官方同人作品，相关 IP 及素材权利归各自权利人所有，与 AstroBox、小米及其他设备厂商无关。",
+    "preview": [
+      "media/管理员 1.webp",
+      "media/ChatGPT 图像 2026年12月20日 20_57_23.webp",
+      "media/ChatGPT 图像 2026年12月20日 20_57_26.png",
+      "media/download.png"
+    ],
+    "icon": "media/download.png",
+    "cover": "media/今日当值-管理员头图.webp",
+    "author": [
+      {
+        "name": "chihuan",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "推荐资源：「帝江号终端」",
+      "url": "https://abox.run/open?source=resv2&id=endfield&provider=OfficialV2",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb10p.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb11.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb11.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb9p.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
